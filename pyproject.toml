@@ -1,0 +1,24 @@
+[project]
+name = "starsector-css-gui"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "E1PsyCongroo", email = "elpsycongroo242@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "flet>=0.84.0",
+]
+
+[project.scripts]
+starsector-css-gui = "starsector_css_gui:main"
+
+[build-system]
+requires = ["uv_build>=0.11.7,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.19.0",
+]
